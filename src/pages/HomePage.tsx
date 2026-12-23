@@ -150,7 +150,7 @@ export default function HomePage() {
             {
               value: "100%",
               label: "charcoal grilled",
-              imageSrc: "https://img.b2bpic.net/free-photo/diet-menu-healthy-fresh-vegetable-fruit-salad-vegan-lunch-bowl-buddha-bowl-salad-with-ingredients-healthy-balanced-vegetarian-food-concept_1150-37835.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/diet-menu-healthy-fresh-vegetable-fruit-salad-vegan-lunch-bowl-buddha-bowl-salad-with-ingredients-healthy-balanced-vegetarian-food-concept_1150-37835.jpg?_wi=1",
               imageAlt: "meat platter with fire"
             }
           ]}
