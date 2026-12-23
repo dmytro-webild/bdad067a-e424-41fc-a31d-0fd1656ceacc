@@ -48,7 +48,7 @@ export default function Layout() {
           emailLabel="Email*"
           emailPlaceholder="your@email.com"
           submitText="Subscribe"
-          imageSrc="https://img.b2bpic.net/free-photo/diet-menu-healthy-fresh-vegetable-fruit-salad-vegan-lunch-bowl-buddha-bowl-salad-with-ingredients-healthy-balanced-vegetarian-food-concept_1150-37835.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/diet-menu-healthy-fresh-vegetable-fruit-salad-vegan-lunch-bowl-buddha-bowl-salad-with-ingredients-healthy-balanced-vegetarian-food-concept_1150-37835.jpg?_wi=2"
           imageAlt="Authentic charcoal grill meat platter over glowing fire"
           caption="/Authentic Charcoal Grill in Riyadh"
           columns={[
